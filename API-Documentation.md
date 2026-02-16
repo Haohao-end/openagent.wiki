@@ -28,11 +28,11 @@
             {
                 "app_count": 0,
                 "created_at": 1713105994,
-                "description": "这是专门用来存储LLMOps课程信息的知识库",
+                "description": "这是专门用来存储LLMOps信息的知识库",
                 "document_count": 13,
-                "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2024/04/07/96b5e270-c54a-4424-aece-ff8a2b7e4331.png",
+                "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2025/04/07/96b5e270-c54a-4424-aece-ff8a2b7e4331.png",
                 "id": "c0759ca8-2d35-4480-83a8-1f41f29d1401",
-                "name": "LLMOps课程知识库",
+                "name": "LLMOps知识库",
                 "updated_at": 1713106758,
                 "word_count": 8850
             }
@@ -86,7 +86,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "id": "5e7834dc-bbca-4ee5-9591-8f297f5acded",
           "debug_conversation_id": "46db30d1-3199-4e79-a0cd-abf12fa6858f",
           "name": "LLMOps聊天机器人",
-          "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2024/04/23/e4422149-4cf7-41b3-ad55-ca8d2caa8f13.png",
+          "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2025/04/23/e4422149-4cf7-41b3-ad55-ca8d2caa8f13.png",
           "description": "这是一个LLMOps的Agent应用",
           "status": "published",
           "draft_updated_at": 1714053834,
@@ -119,7 +119,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   
   {
   	"name": "LLM应用产品经理",
-  	"icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+  	"icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
   	"description": "一个能帮你解答关于LLM应用产品开发的Agent智能体。"
   }
   ```
@@ -210,7 +210,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               {
                   "id": "1550b71a-1444-47ed-a59d-c2f080fbae94",
                   "name": "电商智能客服",
-                  "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+                  "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
                   "description": "## 任务 您的主要使命是通过“DALLE”工具赋能用户，激发他们的创造力。通过询问“您希望设计传达什么信息？”或“这个设计是为了什么场合？”等问题，引导用户分享他们想要创造的设计的核心。不要询问...",
                   "preset_prompt": "",
                   "model_config": {
@@ -285,7 +285,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   
   {
   	"name": "LLM应用产品经理",
-  	"icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+  	"icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
   	"description": "一个能帮你解答关于LLM应用产品开发的Agent智能体。"
   }
   ```
@@ -399,12 +399,12 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               {
                   "id": "1cbb6449-5463-49a4-b0ef-1b94cdf747d7",
                   "name": "Prompt提示词大全",
-                  "icon": "https://itest-llmops-1304251364.cos.ap-guangzhou.myqcloud.com/2024/10/27/67c94d7b-c503-4528-87c4-1810c17689b1.jpg"
+                  "icon": "https://itest-llmops-1304251364.cos.ap-guangzhou.myqcloud.com/2025/10/27/67c94d7b-c503-4528-87c4-1810c17689b1.jpg"
               },
               {
                   "id": "f3f28f75-8e60-4eba-b6df-4d1b390bbd89",
                   "name": "LLMOps项目",
-                  "icon": "https://itest-llmops-1304251364.cos.ap-guangzhou.myqcloud.com/2024/09/29/9f5e42d4-e184-4e2c-88f2-0ef843749e3f.jpg"
+                  "icon": "https://itest-llmops-1304251364.cos.ap-guangzhou.myqcloud.com/2025/09/29/9f5e42d4-e184-4e2c-88f2-0ef843749e3f.jpg"
               }
           ],
           "retrieval_config": {
@@ -1609,7 +1609,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "id": "46db30d1-3199-4e79-a0cd-abf12fa6858f",
           "account_id": "e1baf52a-1be2-4b93-ad62-6fad72f1ec37",
           "name": "项目API文档.md",
-          "key": "2024/05/14/218e5217-ab10-4634-9681-022867955f1b.md",
+          "key": "2025/05/14/218e5217-ab10-4634-9681-022867955f1b.md",
           "size": 30241,
           "extension": ".md",
           "mime_type": "txt",
@@ -1638,7 +1638,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   {
       "code": "success",
       "data": {
-          "image_url": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png"
+          "image_url": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png"
       },
       "message": ""
   }
@@ -2115,12 +2115,12 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               },
               {
                   "id": "f16fa6a3-3088-4b6c-9609-85827f45e9d5",
-                  "name": "LLMOps课程提示词.md",
+                  "name": "LLMOps提示词.md",
                   "status": "waiting",
                   "created_at": 1726858837
               }
           ],
-          "batch": "20240516234156542163"
+          "batch": "20250516234156542163"
       },
       "message": ""
   }
@@ -2158,7 +2158,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 - **请求示例**：
 
   ```bash
-  GET://datasets/46db30d1-3199-4e79-a0cd-abf12fa6858f/documents/batch/20240516234156542163
+  GET://datasets/46db30d1-3199-4e79-a0cd-abf12fa6858f/documents/batch/20250516234156542163
   ```
 
 - **响应示例**：
@@ -3051,7 +3051,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "id": "1550b71a-1444-47ed-a59d-c2f080fbae94",
           "name": "泽辉呀",
           "email": "zehuiya@163.com",
-          "avatar": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+          "avatar": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
           "last_login_at": 1721460914,
           "last_login_ip": "115.141.210.41",
           "created_at": 1721460914
@@ -3139,7 +3139,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   POST:/account/avatar
   
   {
-  	"avatar": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png"
+  	"avatar": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png"
   }
   ```
 
@@ -3585,7 +3585,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               "id": "1550b71a-1444-47ed-a59d-c2f080fbae94",
               "category": "assistant",
               "name": "电商智能客服",
-              "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+              "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
               "description": "## 任务 您的主要使命是通过“DALLE”工具赋能用户，激发他们的创造力。通过询问“您希望设计传达什么信息？”或“这个设计是为了什么场合？”等问题，引导用户分享他们想要创造的设计的核心。不要询问...",
               "model_config": {
                   "provider": "openai",
@@ -3684,7 +3684,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
                   "id": "e1baf52a-1be2-4b93-ad62-6fad72f1ec37",
                   "name": "工作流测试组件",
                   "tool_call_name": "GongZuoLiuCeShiZuJian",
-                  "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+                  "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
                   "description": "当需要使用工作流进行测试的时候，可以使用该组件",
                   "status": "draft",
                   "is_debug_passed": true,
@@ -3729,7 +3729,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   {
       "name": "工作流测试组件",
       "tool_call_name": "GongZuoLiuCeShiZuJian",
-      "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+      "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
       "description": "当需要使用工作流进行测试的时候，可以使用该组件"
   }
   ```
@@ -3769,7 +3769,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   {
       "name": "工作流测试组件",
       "tool_call_name": "GongZuoLiuCeShiZuJian",
-      "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+      "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
       "description": "当需要使用工作流进行测试的时候，可以使用该组件"
   }
   ```
@@ -3822,7 +3822,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "id": "e1baf52a-1be2-4b93-ad62-6fad72f1ec37",
           "name": "工作流测试组件",
           "tool_call_name": "GongZuoLiuCeShiZuJian",
-          "icon": "https://cdn.itest.com/2024/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
+          "icon": "https://cdn.itest.com/2025/05/14/218e5217-ab10-4634-9681-022867955f1b.png",
           "description": "当需要使用工作流进行测试的时候，可以使用该组件",
           "status": "draft",
           "is_debug_passed": true,
@@ -4269,7 +4269,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 13.1 与辅助 Agent 进行 Chat 对话
 
-- **接口说明**：该接口主要用于与 LLMOps 辅助 Agent 进行 Chat 对话，接口为流式事件输出，辅助 Agent 拥有一个挂载在本地文件的向量数据库，并绑定 `创建Agent工具`，该 Agent 主要用来辅助课程学习+项目使用（例如教学 LLMOps 要怎么使用、课程的特定知识点讲解等），接口的响应数据格式和 `调试会话` 保持一致。
+- **接口说明**：该接口主要用于与 LLMOps 辅助 Agent 进行 Chat 对话，接口为流式事件输出，辅助 Agent 拥有一个挂载在本地文件的向量数据库，并绑定 `创建Agent工具`，该 Agent 主要用来辅助学习+项目使用（例如教学 LLMOps 要怎么使用、的特定知识点讲解等），接口的响应数据格式和 `调试会话` 保持一致。
 
 - **接口信息**：`授权`+`POST:/assistant-agent/chat`
 
