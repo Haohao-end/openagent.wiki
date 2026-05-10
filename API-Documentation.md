@@ -1,4 +1,4 @@
-# LLMOps 项目 API 文档
+# OpenAgent项目 API 文档
 
 应用 API 接口统一以 JSON 格式返回，并且包含 3 个字段：`code`、`data` 和 `message`，分别代表`业务状态码`、`业务数据`和`接口附加信息`。
 
@@ -28,11 +28,11 @@
             {
                 "app_count": 0,
                 "created_at": 1713105994,
-                "description": "这是专门用来存储LLMOps信息的知识库",
+                "description": "这是专门用来存储OpenAgent信息的知识库",
                 "document_count": 13,
                 "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2025/04/07/96b5e270-c54a-4424-aece-ff8a2b7e4331.png",
                 "id": "c0759ca8-2d35-4480-83a8-1f41f29d1401",
-                "name": "LLMOps知识库",
+                "name": "OpenAgent知识库",
                 "updated_at": 1713106758,
                 "word_count": 8850
             }
@@ -85,9 +85,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
       "data": {
           "id": "5e7834dc-bbca-4ee5-9591-8f297f5acded",
           "debug_conversation_id": "46db30d1-3199-4e79-a0cd-abf12fa6858f",
-          "name": "LLMOps聊天机器人",
+          "name": "OpenAgent聊天机器人",
           "icon": "https://itest-llmops-1257184990.cos.ap-guangzhou.myqcloud.com/2025/04/23/e4422149-4cf7-41b3-ad55-ca8d2caa8f13.png",
-          "description": "这是一个LLMOps的Agent应用",
+          "description": "这是一个OpenAgent的Agent应用",
           "status": "published",
           "draft_updated_at": 1714053834,
           "updated_at": 1714053834,
@@ -403,7 +403,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               },
               {
                   "id": "f3f28f75-8e60-4eba-b6df-4d1b390bbd89",
-                  "name": "LLMOps项目",
+                  "name": "OpenAgent项目",
                   "icon": "https://itest-llmops-1304251364.cos.ap-guangzhou.myqcloud.com/2025/09/29/9f5e42d4-e184-4e2c-88f2-0ef843749e3f.jpg"
               }
           ],
@@ -963,7 +963,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 2.2 获取所有内置插件列表信息
 
-- **接口说明**：获取 LLMOps 项目中所有内置插件列表信息，该接口会一次性获取所有提供商/工具，无分页，适用于 `插件广场` 与 `AI应用编排` 页面。
+- **接口说明**：获取 OpenAgent 项目中所有内置插件列表信息，该接口会一次性获取所有提供商/工具，无分页，适用于 `插件广场` 与 `AI应用编排` 页面。
 
 - **接口信息**：`授权`+`GET:/builtin-tools`
 
@@ -1315,7 +1315,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 2.7 创建自定义 API 工具提供者
 
-- **接口说明**：用于将企业现有的 API 服务接入到 LLMOps 项目创建自定义 API 工具，对于该自定义工具，支持 GET+POST 两种 HTTP 方法的 URL 链接，并且对 OpenAPI-Schema 规范进行简化+调整，以让其更适配 LLMOps 项目。
+- **接口说明**：用于将企业现有的 API 服务接入到 OpenAgent项目创建自定义 API 工具，对于该自定义工具，支持 GET+POST 两种 HTTP 方法的 URL 链接，并且对 OpenAPI-Schema 规范进行简化+调整，以让其更适配 OpenAgent项目。
 
 - **接口信息**：`授权`+`POST:/api-tools`
 
@@ -1685,7 +1685,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "list": [
               {
                   "id": "46db30d1-3199-4e79-a0cd-abf12fa6858f",
-                  "name": "LLMOps知识库",
+                  "name": "OpenAgent知识库",
                   "icon": "https://cdn.itest.com/dataset.png",
                   "description": "JavaScript 是一种高级编程语言，用于创建交互式网页和动态效果。JavaScript 在前端开发中扮演着非常重要的角色，因此学习 JavaScript 对于初级前端工程师来说非常必要。JavaScript...",
                   "document_count": 10,
@@ -1723,9 +1723,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
   ```json
   {
-      "name": "LLMOps知识库",
+      "name": "OpenAgent知识库",
       "icon": "https://cdn.itest.com/dataset.jpg",
-      "description": "Useful for when you want to answer queries about the LLMOps知识库"
+      "description": "Useful for when you want to answer queries about the OpenAgent知识库"
   }
   ```
 
@@ -1759,9 +1759,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   POST:/dataset/e1baf52a-1be2-4b93-ad62-6fad72f1ec37
   
   {
-      "name": "LLMOps知识库",
+      "name": "OpenAgent知识库",
       "icon": "https://cdn.itest.com/dataset.jpg",
-      "description": "Useful for when you want to answer queries about the LLMOps知识库"
+      "description": "Useful for when you want to answer queries about the OpenAgent知识库"
   }
   ```
 
@@ -1837,7 +1837,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
       "code": "success",
       "data": {
           "id": "46db30d1-3199-4e79-a0cd-abf12fa6858f",
-          "name": "LLMOps知识库",
+          "name": "OpenAgent知识库",
           "icon": "https://cdn.itest.com/dataset.png",
           "description": "JavaScript 是一种高级编程语言，用于创建交互式网页和动态效果。JavaScript 在前端开发中扮演着非常重要的角色，因此学习 JavaScript 对于初级前端工程师来说非常必要。JavaScript...",
           "document_count": 10,
@@ -1893,7 +1893,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   POST:/dataset/e1baf52a-1be2-4b93-ad62-6fad72f1ec37/hit
   
   {
-      "query": "LLMOps",
+      "query": "OpenAgent",
       "retrieval_strategy": "hybrid",
       "k": 10,
       "score": 0.4
@@ -1910,7 +1910,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
               "id": "b7087193-8e1b-4e88-8ae4-48a0f90a8ad5",
               "document": {
   				"id": "6a266b4b-d03b-4066-a4bb-f64abfe23b9d",
-                  "name": "LLMOps项目API文档.md",
+                  "name": "OpenAgent项目API文档.md",
                   "extension": "md",
                   "mime_type": "md"
               },
@@ -1965,7 +1965,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           {
               "id": "26834b62-8bb4-410b-a626-00aded4892b9",
               "dataset_id": "e1baf52a-1be2-4b93-ad62-6fad72f1ec37",
-              "query": "LLMOps是什么?",
+              "query": "OpenAgent是什么?",
               "source": "Hit Testing",
               "created_at": 1726858849
           }
@@ -2021,7 +2021,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "list": [
               {
                   "id": "bde70d64-cbcc-47e7-a0f5-b51200b87c7c",
-                  "name": "LLMOps项目提示词.md",
+                  "name": "OpenAgent项目提示词.md",
                   "character_count": 4700,
                   "hit_count": 0,
                   "position": 21,
@@ -2109,13 +2109,13 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
           "documents": [
               {
                   "id": "c8bd1894-f64b-46d3-9928-54e452669f9e",
-                  "name": "LLMOps项目API文档.md",
+                  "name": "OpenAgent项目API文档.md",
                   "status": "waiting",
                   "created_at": 1726858840
               },
               {
                   "id": "f16fa6a3-3088-4b6c-9609-85827f45e9d5",
-                  "name": "LLMOps提示词.md",
+                  "name": "OpenAgent提示词.md",
                   "status": "waiting",
                   "created_at": 1726858837
               }
@@ -2837,7 +2837,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   POST:/conversations/2d7d3e3f-95c9-4d9d-ba9c-9daaf09cc8a8/name
   
   {
-  	"name": "新的LLMOps会话"
+  	"name": "新的OpenAgent会话"
   }
   ```
 
@@ -2918,7 +2918,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 6.2 指定第三方授权服务的授权地址
 
-- **接口说明**：用于第三方授权服务确认后的回调地址，例如 `github` 授权登录后，会跳转回 LLMOps 平台，并携带相关的 `code` 标识，用于在后端获取对应用户的授权凭证。
+- **接口说明**：用于第三方授权服务确认后的回调地址，例如 `github` 授权登录后，会跳转回 OpenAgent平台，并携带相关的 `code` 标识，用于在后端获取对应用户的授权凭证。
 
 - **接口信息**：`无需授权`+`POST:/oauth/authorize/:provider_name`
 
@@ -2956,7 +2956,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 6.3 账号密码登录
 
-- **接口说明**：使用账号/邮箱+密码登录 LLMOps 平台 API 接口。
+- **接口说明**：使用账号/邮箱+密码登录 OpenAgent平台 API 接口。
 
 - **接口信息**：`无需授权`+`POST:/auth/password-login`
 
@@ -3245,7 +3245,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   
   {
       "is_active": true,
-      "remark": "网LLMOps项目API秘钥信息"
+      "remark": "OpenAgent项目API秘钥信息"
   }
   ```
 
@@ -3306,7 +3306,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   
   {
       "is_active": true,
-      "remark": "网LLMOps项目API秘钥信息"
+      "remark": "OpenAgent项目API秘钥信息"
   }
   ```
 
@@ -3519,7 +3519,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 10.1 获取应用广场分类列表信息
 
-- **接口说明**：该接口主要用于获取 LLMOps 应用广场 Agent 模板分类列表信息，接口会一次性返回所有数据。
+- **接口说明**：该接口主要用于获取 OpenAgent应用广场 Agent 模板分类列表信息，接口会一次性返回所有数据。
 
 - **接口信息**：`授权`+`GET:/builtin-apps/categories`
 
@@ -3552,7 +3552,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 10.2 获取内置应用模板列表信息
 
-- **接口说明**：该接口主要用于获取 LLMOps 项目中内置的 Agent 智能体应用模板列表信息，该接口会一次性返回所有数据，不支持分页，在后端会使用 YAML 的方式记录对应 Agent 应用的模板信息。
+- **接口说明**：该接口主要用于获取 OpenAgent项目中内置的 Agent 智能体应用模板列表信息，该接口会一次性返回所有数据，不支持分页，在后端会使用 YAML 的方式记录对应 Agent 应用的模板信息。
 
 - **接口信息**：`授权`+`GET:/builtin-apps`
 
@@ -4074,9 +4074,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ## 12. 语言模型模块
 
-### 12.1 获取LLMOps语言模型列表
+### 12.1 获取OpenAgent语言模型列表
 
-- **接口说明**：该接口主要用于获取 LLMOps 项目中集成的语言模型列表，接口不支持分页，会一次性返回所有提供商+语言模型信息，其中最外层是语言模型对应的提供商信息，在提供商下会展示所有语言模型。
+- **接口说明**：该接口主要用于获取 OpenAgent项目中集成的语言模型列表，接口不支持分页，会一次性返回所有提供商+语言模型信息，其中最外层是语言模型对应的提供商信息，在提供商下会展示所有语言模型。
 
 - **接口信息**：`授权`+`GET:/language-models`
 
@@ -4269,7 +4269,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
 
 ### 13.1 与辅助 Agent 进行 Chat 对话
 
-- **接口说明**：该接口主要用于与 LLMOps 辅助 Agent 进行 Chat 对话，接口为流式事件输出，辅助 Agent 拥有一个挂载在本地文件的向量数据库，并绑定 `创建Agent工具`，该 Agent 主要用来辅助学习+项目使用（例如教学 LLMOps 要怎么使用、的特定知识点讲解等），接口的响应数据格式和 `调试会话` 保持一致。
+- **接口说明**：该接口主要用于与 OpenAgent辅助 Agent 进行 Chat 对话，接口为流式事件输出，辅助 Agent 拥有一个挂载在本地文件的向量数据库，并绑定 `创建Agent工具`，该 Agent 主要用来辅助学习+项目使用（例如教学 OpenAgent要怎么使用、的特定知识点讲解等），接口的响应数据格式和 `调试会话` 保持一致。
 
 - **接口信息**：`授权`+`POST:/assistant-agent/chat`
 
@@ -4419,14 +4419,14 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MTY0NTY3O
   }
   ```
 
-##  LLMOps 项目扩展资料
+##  OpenAgent项目扩展资料
 
 ### 01. 项目 OpenAPI-Schema 规范
 
-在 LLMOps 项目中，如果使用完整的 OpenAPI-Schema 规范来描述 API 工具会显得特别繁琐，所以我们对 OpenAPI-Schema 规范进行相应的简化+调整，做出如下约定：
+在 OpenAgent项目中，如果使用完整的 OpenAPI-Schema 规范来描述 API 工具会显得特别繁琐，所以我们对 OpenAPI-Schema 规范进行相应的简化+调整，做出如下约定：
 
 1. 所有的外部 API 请求类型只有 GET 和 POST，并没有 DELETE/PUT 等方法，一个路径下可以拥有多个方法，例如同时拥有 GET 和 POST，在项目中使用 OperationId 进行唯一标识判断；
-2. 基础的 API 地址有且只有一个，被添加到 server 中，该规范是 LLMOps 项目自行约定的，并不是 OpenAPI 规范；
+2. 基础的 API 地址有且只有一个，被添加到 server 中，该规范是 OpenAgent项目自行约定的，并不是 OpenAPI 规范；
 3. 接口的数据可以作为参数被附加到 `Header/Query/Cookie/Path/RequestBody` 这 4 个位置；
 4. 所有的参数都使用 `parameters` 进行记录，`in` 参数的类型支持 `path/query/header/cookie/request_body` 中，分别代表 `请求路径`、`查询query`、`header请求头`、`cookie`、`RequestBody(只有POST才有)` 。
 5. `type` 类型支持 `str(字符串)`、`float(浮点型)`、`int(整形)`、`bool(布尔值)` 共计 4 种基础类型，注意下该规范并不是 OpenAPI 内置的定义，而是我们为了简化描述方案而约定的。
